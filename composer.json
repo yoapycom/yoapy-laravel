@@ -1,0 +1,46 @@
+{
+  "name": "yoapycom/yoapy-laravel",
+  "description": "Laravel client for YoApy API (HMAC-signed, JSON-only).",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "yoapy",
+    "social media",
+    "api",
+    "laravel",
+    "hmac",
+    "scheduler"
+  ],
+  "authors": [
+    {
+      "name": "YoApy Team",
+      "email": "contact@yoapy.com"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "illuminate/support": "^10.0|^11.0",
+    "illuminate/http": "^10.0|^11.0",
+    "guzzlehttp/guzzle": "^7.8"
+  },
+  "replace": {
+    "yoapy/yoapy-laravel": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "YoApy\\Laravel\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "YoApy\\Laravel\\YoApyServiceProvider"
+      ],
+      "aliases": {
+        "YoApy": "YoApy\\Laravel\\Facades\\YoApy"
+      }
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
